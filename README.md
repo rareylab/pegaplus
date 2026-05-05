@@ -1,2 +1,2 @@
 # PegaPlus
-PegaPlus Software Components and Exemplary Web Server
+The scripts and the jupyter notebook used for the evaluation of PegaPlus are presented here. The Jupyter notebook used for the embedding evaluation can be found in the 'embedding_evaluation' folder, and the scripts used to evaluate the online SVM can be found in the 'online_svm_evaluation' folder.

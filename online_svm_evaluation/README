@@ -1,0 +1,47 @@
+Dependencies
+rdkit
+numpy
+pandas
+matplotlib
+
+
+For paper
+rm results/*
+mkdir results/
+python3 evaluate.py -i test_files/ar.sdf -c test_files/ar_correct.csv -l pegasos -d fingerprint --iterations 50 -s 1 &&
+python3 evaluate.py -i test_files/ache.sdf -c test_files/ache_correct.csv -l pegasos -d fingerprint --iterations 50 -s 1 &&
+python3 evaluate.py -i test_files/p38.sdf -c test_files/p38_correct.csv -l pegasos -d fingerprint --iterations 50 -s 1 &&
+python3 evaluate.py -i test_files/pdgfrb.sdf -c test_files/pdgfrb_correct.csv -l pegasos -d fingerprint --iterations 50 -s 1 &&
+python3 evaluate.py -i test_files/cox2.sdf -c test_files/cox2_correct.csv -l pegasos -d fingerprint --iterations 50 -s 1 &&
+python3 evaluate.py -i test_files/inha.sdf -c test_files/inha_correct.csv -l pegasos -d fingerprint --iterations 50 -s 1 &&
+python3 evaluate.py -i test_files/fgfr1.sdf -c test_files/fgfr1_correct.csv -l pegasos -d fingerprint --iterations 50 -s 1 &&
+python3 evaluate.py -i test_files/src.sdf -c test_files/src_correct.csv -l pegasos -d fingerprint --iterations 50 -s 1 &&
+python3 evaluate.py -i test_files/ar.sdf -c test_files/ar_correct.csv -l pegasos -d fingerprint --iterations 50 -s 2 &&
+python3 evaluate.py -i test_files/ache.sdf -c test_files/ache_correct.csv -l pegasos -d fingerprint --iterations 50 -s 2 &&
+python3 evaluate.py -i test_files/p38.sdf -c test_files/p38_correct.csv -l pegasos -d fingerprint --iterations 50 -s 2 &&
+python3 evaluate.py -i test_files/pdgfrb.sdf -c test_files/pdgfrb_correct.csv -l pegasos -d fingerprint --iterations 50 -s 2 &&
+python3 evaluate.py -i test_files/cox2.sdf -c test_files/cox2_correct.csv -l pegasos -d fingerprint --iterations 50 -s 2 &&
+python3 evaluate.py -i test_files/inha.sdf -c test_files/inha_correct.csv -l pegasos -d fingerprint --iterations 50 -s 2 &&
+python3 evaluate.py -i test_files/fgfr1.sdf -c test_files/fgfr1_correct.csv -l pegasos -d fingerprint --iterations 50 -s 2 &&
+python3 evaluate.py -i test_files/src.sdf -c test_files/src_correct.csv -l pegasos -d fingerprint --iterations 50 -s 2 &&
+python3 evaluate.py -i test_files/ar.sdf -c test_files/ar_correct.csv -l modifiedPegasos -d fingerprint --iterations 50 -s 1 &&
+python3 evaluate.py -i test_files/ache.sdf -c test_files/ache_correct.csv -l modifiedPegasos -d fingerprint --iterations 50 -s 1 &&
+python3 evaluate.py -i test_files/p38.sdf -c test_files/p38_correct.csv -l modifiedPegasos -d fingerprint --iterations 50 -s 1 &&
+python3 evaluate.py -i test_files/pdgfrb.sdf -c test_files/pdgfrb_correct.csv -l modifiedPegasos -d fingerprint --iterations 50 -s 1 &&
+python3 evaluate.py -i test_files/cox2.sdf -c test_files/cox2_correct.csv -l modifiedPegasos -d fingerprint --iterations 50 -s 1 &&
+python3 evaluate.py -i test_files/inha.sdf -c test_files/inha_correct.csv -l modifiedPegasos -d fingerprint --iterations 50 -s 1 &&
+python3 evaluate.py -i test_files/fgfr1.sdf -c test_files/fgfr1_correct.csv -l modifiedPegasos -d fingerprint --iterations 50 -s 1 &&
+python3 evaluate.py -i test_files/src.sdf -c test_files/src_correct.csv -l modifiedPegasos -d fingerprint --iterations 50 -s 1 &&
+python3 evaluate.py -i test_files/ar.sdf -c test_files/ar_correct.csv -l modifiedPegasos -d fingerprint --iterations 50 -s 2 &&
+python3 evaluate.py -i test_files/ache.sdf -c test_files/ache_correct.csv -l modifiedPegasos -d fingerprint --iterations 50 -s 2 &&
+python3 evaluate.py -i test_files/p38.sdf -c test_files/p38_correct.csv -l modifiedPegasos -d fingerprint --iterations 50 -s 2 &&
+python3 evaluate.py -i test_files/pdgfrb.sdf -c test_files/pdgfrb_correct.csv -l modifiedPegasos -d fingerprint --iterations 50 -s 2 &&
+python3 evaluate.py -i test_files/cox2.sdf -c test_files/cox2_correct.csv -l modifiedPegasos -d fingerprint --iterations 50 -s 2 &&
+python3 evaluate.py -i test_files/inha.sdf -c test_files/inha_correct.csv -l modifiedPegasos -d fingerprint --iterations 50 -s 2 &&
+python3 evaluate.py -i test_files/fgfr1.sdf -c test_files/fgfr1_correct.csv -l modifiedPegasos -d fingerprint --iterations 50 -s 2 &&
+python3 evaluate.py -i test_files/src.sdf -c test_files/src_correct.csv -l modifiedPegasos -d fingerprint --iterations 50 -s 2 &&
+python3 evaluate_ml_comparison.py &&
+python3 evaluate_sumUpBoxPlot.py &&
+python3 silhouette_analysis.py --sdf test_files/ache.sdf --csv test_files/ache_correct.csv --name AChE && python3 silhouette_analysis.py --sdf test_files/ar.sdf --csv test_files/ar_correct.csv --name AR && python3 silhouette_analysis.py --sdf test_files/cox2.sdf --csv test_files/cox2_correct.csv --name COX-2 && python3 silhouette_analysis.py --sdf test_files/fgfr1.sdf --csv test_files/fgfr1_correct.csv --name FGFr1 && python3 silhouette_analysis.py --sdf test_files/inha.sdf --csv test_files/inha_correct.csv --name InhA && python3 silhouette_analysis.py --sdf test_files/p38.sdf --csv test_files/p38_correct.csv --name 'P38 MAP' && python3 silhouette_analysis.py --sdf test_files/pdgfrb.sdf --csv test_files/pdgfrb_correct.csv --name PDGFrb && python3 silhouette_analysis.py --sdf test_files/src.sdf --csv test_files/src_correct.csv --name SRC &&
+python3 plot_ari_manual_vs_ml.py results/*_ari*.csv -o results/ --no-runs &&
+python3 visualize_times.py -f results/time_* -o1 timing_overview.jpg
